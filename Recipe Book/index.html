@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Book</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🍽 Recipe Book</h1>
+    </header>
+
+    <main>
+       
+        <section id="form-section">
+            <h2 id="form-title">Add a New Recipe</h2>
+            <form id="recipe-form">
+                <input type="hidden" id="recipe-id" />
+                <input type="text" id="recipe-name" placeholder="Recipe Name" required />
+                <textarea id="recipe-desc" placeholder="Recipe Description" required></textarea>
+                <input type="text" id="recipe-ingredients" placeholder="Ingredients (comma-separated)" required />
+                <input type="file" id="recipe-image" accept="image/*" />
+                <button type="submit" id="submit-btn">Add Recipe</button>
+                <button type="button" id="cancel-btn" style="display:none;">Cancel Edit</button>
+            </form>
+        </section>
+
+        <!-- Recipe List -->
+        <section id="recipes-section">
+            <h2>Saved Recipes</h2>
+            <div id="recipes-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Recipe Book | Created by Shlok Kumar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
